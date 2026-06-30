@@ -1,0 +1,47 @@
+<body style="white-space: pre"> <!-- white-space: pre here to show the spaces right -->
+  
+</body>
+<script> // Part 2A of the assignment
+  let text = ""
+  for (let i = 1; i <= 10; i++) { // Have to set i to 1 to start at one to actually fit the example as the example started from an odd and not an even
+    if (i%2 == 1){
+      if (i == 5) {
+        text = text + "Q"
+      }
+      else {
+        text = text + "O"
+      }
+    }
+    else {
+      text = text + "X"
+    }
+  }
+   //removing the // on the lower line will put it in the body tag
+  // document.body.innerText = text
+  console.log(text);
+  
+
+  //Part 2B
+  let text2b = "";
+  for (let i = 0; i < 20; i++) {
+    let random = Math.random() * 5
+    let roundedUp = Math.ceil(random)
+    text2b += "O" + " ".repeat(roundedUp)
+  }
+  //removing the // on the lower line will put it in the body tag
+  // document.body.innerText = text2b
+  console.log(text2b);
+  
+  //Part 2C
+  let cityNames = ["kiruna","uppsala","malmö","gothenburg","stockholm"]
+  for (let i = 0; i < cityNames.length; i++) {
+    let city = cityNames[i]
+    for (let b = 0; b < city.length; b++) {
+      let letter = city[b]
+      if (b == 0) {
+        letter = letter.toUpperCase()
+      }
+      console.log(letter);
+    }
+  }
+</script>
